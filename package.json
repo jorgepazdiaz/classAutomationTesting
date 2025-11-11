@@ -1,0 +1,18 @@
+{
+  "name": "proyectoselenium",
+  "version": "1.0.0",
+  "description": "exit",
+  "main": "index.js",
+  "dependencies": {
+    "multiple-cucumber-html-reporter": "^1.18.0"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "report": "node index.js",
+    "pageTitle": "Mi Reporte Cucumber",
+    "reportName": "Reporte de Feature",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jorge Paz",
+  "license": "ISC"
+}
